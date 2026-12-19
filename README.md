@@ -22,7 +22,7 @@ I am a final-year **Software Engineering undergraduate** passionate about archit
 - 🔭 Currently focusing on **enterprise Java architectures, REST APIs, and modern React ecosystems**
 - 🌱 Continuously refining skills in **clean code, ORM optimization, and full-stack deployment**
 - 🤝 Actively seeking **Software Engineering Internships** or **Entry-Level Remote Opportunities**
-- 📫 Reach me directly at **[mohomedraihan3212@gmail.com](mailto:mohomedraihan321@gmail.com)**
+- 📫 Reach me directly at **[mohomedraihan321@gmail.com](mailto:mohomedraihan321@gmail.com)**
 
 ---
 
