@@ -8,7 +8,7 @@
 <br/>
 
 [![Email](https://img.shields.io/badge/Email-mohomedraihan321%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohomedraihan321@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL_HERE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohomed-raihan-dev)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://raihan-portfolio-three.vercel.app/)
 
 </div>
